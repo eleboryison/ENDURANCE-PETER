@@ -1,0 +1,6 @@
+{
+  "name": "Xylos",
+  "description": "Secure dark-themed binary trading margin builder, calculator, and alert tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
